@@ -1,5 +1,7 @@
 # DO Ekstrak by MusexDo
 
+![DO Ekstrak](promo.svg)
+
 Free APK extractor and split-APK installer for Android. No ads.
 
 ## English
